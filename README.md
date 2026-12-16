@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sakshikande4/leetcode-submitions/tree/master/0070-climbing-stairs) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0119-pascals-triangle-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0119-pascals-triangle-ii) |
 ## Memoization
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0100-same-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sakshikande4/leetcode-submitions/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/sakshikande4/leetcode-submitions/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sakshikande4/leetcode-submitions/tree/master/0036-valid-sudoku) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/sakshikande4/leetcode-submitions/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
